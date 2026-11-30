@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dashboard (Node.js)
+node_modules/
+# frontend/dist is kept on purpose: the dashboard runs without installing Node.js
+
+# Databases and backups created when the dashboard runs
+*.db
+*.db-journal
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env

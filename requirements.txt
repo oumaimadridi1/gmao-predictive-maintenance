@@ -1,0 +1,11 @@
+# Improvements 1 to 3 (notebooks)
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
+tensorflow
+
+# Improvement 4 (dashboard server)
+fastapi
+uvicorn
